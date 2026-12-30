@@ -24,7 +24,7 @@
 //! spelled it.
 
 use context::property::PEER_MAC;
-use identify::{IdentifyError, Presented, StreamArrival, TransportIdentifier};
+use identity::identify::{IdentifyError, Presented, StreamArrival, TransportIdentifier};
 use xcore::{Arriving, Mechanism};
 
 /// The mechanism this module implements, declared here.

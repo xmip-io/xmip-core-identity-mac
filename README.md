@@ -1,6 +1,6 @@
-# xmip-core-identify-mac
+# xmip-core-identity-mac
 
-Identify by mac: the peer's link-layer address where the transport reports one; a transport-layer claim, passed. A technology of [xmip-core-identify](https://github.com/xmip-io/xmip-core-identify).
+Identify by mac: the peer's link-layer address where the transport reports one; a transport-layer claim, passed. A technology of [xmip-core-identity](https://github.com/xmip-io/xmip-core-identity).
 
 ## Verification
 
